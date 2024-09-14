@@ -21,8 +21,26 @@ Before using any functions, you should define a constant dictionary that will ho
 After you setup your project and define the firebaseConfig constant the only thing that is left is to start using Firebase Godot Lite
 
 ```GDScript
-func initialize(config : Dictionary):
+func initialize(config : Dictionary)
 ```
+Put this in your _ready function, or whenever you wish to start using the plugin:
 ```GDScript
 FirebaseLite.initialize(firebaseConfig)
+```
+
+## Terminate Firebase Godot Lite
+If you have to need to continue using Firebase in your project use this function:
+```GDScript
+FirebaseLite.terminateFirestore()
+```
+
+## Stop using specific Firebase product
+Authentication, Realtime Database, Firestore and Storage are all initialized together, so if you have no need for any of them you can use this function:
+```GDScript
+func terminate(app: String)
+```
+where the *app* variable is simply the product name passed as a *String*
+
+```GDScript
+FirebaseLite.terminate("Realtime Database")
 ```
