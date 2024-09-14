@@ -20,3 +20,33 @@ returns the kind of response, users local id, last login date, creation date, an
 FirebaseLite.Authentication.deleteAccount()
 ```
 Deletes the account of logged in user
+
+## Change user email
+```GDScript
+FirebaseLite.Authentication.changeEmail(email : String)
+```
+
+## Change user password
+```GDScript
+FirebaseLite.Authentication.changePassword(password : String)
+```
+
+## Link user account with email
+```GDScript
+FirebaseLite.Authentication.linkWithEmail(email : String, password : String)
+```
+
+## Send email verification 
+```GDScript
+FirebaseLite.Authentication.sendEmailVerification()
+```
+
+## Update user display name
+```GDScript
+FirebaseLite.Authentication.updateDisplayName(displayName : String)
+```
+
+## Update user photo
+```GDScript
+FirebaseLite.Authentication.updatePhoto(photoUrl : String)
+```
