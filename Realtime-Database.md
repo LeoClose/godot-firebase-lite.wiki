@@ -26,7 +26,7 @@ var data = await FirebaseLite.RealtimeDatabase.read("godot/firebase")
 ```GDScript
 FirebaseLite.RealtimeDatabase.delete(path : String)
 ```
-## Listen for realtime changes
+## Listen for realtime changes at a specific path
 connect these signals in your script (example):
 ```GDScript
 FirebaseLite.RealtimeDatabase.connect("refUpdated", refUpdated) # every change will be handled here
