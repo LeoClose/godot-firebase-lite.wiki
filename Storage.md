@@ -2,7 +2,7 @@
 ```GDScript
 FirebaseLite.Storage.upload(file : String, path : String, meta : Dictionary = {})
 ```
-**meta** is optional and can be updated later on
+**meta** is optional and can be updated later on\
 Example:
 ```GDScript
 FirebaseLite.Storage.upload("path/to/file.png", "folder1/folder2/file.png", {"godotFirebase": "lite"})
