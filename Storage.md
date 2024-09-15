@@ -23,6 +23,10 @@ FirebaseLite.Storage.delete(path : String)
 ```GDScript
 FirebaseLite.Storage.addMeta(path: String, meta: Dictionary)
 ```
+Example:
+```GDScript
+FirebaseLite.Storage.addMeta("path/to/file.png", {"godotFirebase": "lite"})
+```
 ## Query
 ```GDScript
 FirebaseLite.Storage.query(path: String, meta: Array)
