@@ -19,15 +19,15 @@ Before using any functions, you should define a constant dictionary that will ho
 > Update your constant like example below
 ```GDScript
 const firebaseConfig = {
-  apiKey: "AIzaSyC97ArscHNkBkS8m953IdtFGmN3VMmt6JY",
-  authDomain: "aoh2mp.firebaseapp.com",
+  apiKey: "exampleKey",
+  authDomain: "exampleDomain",
   • • •
 ```
 to:
 ```GDScript
 const firebaseConfig = {
-  "apiKey": "AIzaSyC97ArscHNkBkS8m953IdtFGmN3VMmt6JY",
-  "authDomain": "aoh2mp.firebaseapp.com",
+  "apiKey": "exampleKey",
+  "authDomain": "exampleDomain",
   • • •
 ```
 
