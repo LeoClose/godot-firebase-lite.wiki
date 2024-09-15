@@ -14,14 +14,28 @@ Before using any functions, you should define a constant dictionary that will ho
 **1) Copy the firebaseConfig constant you were shown when you created your web application, or you found in the project settings**
 
 **2) Paste it somewhere at the top of the script you'll first be using Firebase in, or the script that will manage all your Firebase needs**
-> [!NOTE]
-> Be sure to rename all the keys in the way you add " to them
+
+> [!CAUTION]
+> Update your constant like example below
+```GDScript
+const firebaseConfig = {
+  apiKey: "AIzaSyC97ArscHNkBkS8m953IdtFGmN3VMmt6JY",
+  authDomain: "aoh2mp.firebaseapp.com",
+  • • •
+```
+to:
+```GDScript
+const firebaseConfig = {
+  "apiKey": "AIzaSyC97ArscHNkBkS8m953IdtFGmN3VMmt6JY",
+  "authDomain": "aoh2mp.firebaseapp.com",
+  • • •
+```
 
 ## Initialize Firebase Godot Lite
 After you setup your project and define the firebaseConfig constant the only thing that is left is to start using Firebase Godot Lite
 
 ```GDScript
-func initialize(config : Dictionary)
+FirebaseLite.initialize(config : Dictionary)
 ```
 Put this in your _ready function, or whenever you wish to start using the plugin:
 ```GDScript
@@ -37,7 +51,7 @@ FirebaseLite.terminateFirestore()
 ## Stop using specific Firebase product
 Authentication, Realtime Database, Firestore and Storage are all initialized together, so if you have no need for any of them you can use this function:
 ```GDScript
-func terminate(app: String)
+FirebaseLite.terminate(app: String)
 ```
 where the *app* variable is simply the product name passed as a *String*
 
