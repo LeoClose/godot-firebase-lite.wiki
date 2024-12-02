@@ -27,7 +27,7 @@ Example:
 ```GDScript
 FirebaseLite.Storage.addMeta("path/to/file.png", {"godotFirebase": "lite"})
 ```
-## Query
+## List all files
 ```GDScript
-FirebaseLite.Storage.query(path: String, meta: Array)
+FirebaseLite.Storage.list()
 ```
