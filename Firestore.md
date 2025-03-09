@@ -31,3 +31,4 @@ Example:
 ```GDScript
 var data = await FirebaseLite.Firestore.query("collection", "key", "EQUAL", "value")
 ```
+[More info about queries](https://github.com/LeoClose/godot-firebase-lite/issues/3#issuecomment-2708975806)
